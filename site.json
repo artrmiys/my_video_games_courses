@@ -1,6 +1,6 @@
 {
  "title": "Diseño de Videojuegos — Da Vinci",
- "subtitle": "Clases grabadas de la carrera, con doblaje automático al ruso. Acceso solo por enlace.",
+ "subtitle": "Clases grabadas en español. Algunas incluyen doblaje al ruso. Acceso por enlace.",
  "subjects": [
   {
    "code": "04_01",
@@ -28,13 +28,21 @@
    "code": "04_03",
    "name": "Efectos Visuales",
    "cuatrimestre": 4,
-   "playlist": "PLfB6wzOuLDGY"
+   "playlist": "PLfB6wzOuLDGY",
+   "youtube_es": [
+    "Y7srXp0gz8s",
+    "iqqT0xeu5AM"
+   ]
   },
   {
    "code": "05_02",
    "name": "Escenarios e Interfaces",
    "cuatrimestre": 5,
-   "playlist": "PLcuEOKYtmsBU"
+   "playlist": "PLcuEOKYtmsBU",
+   "youtube_es": [
+    "YVZo8H6O-jY",
+    "S9mFc3UnA_g"
+   ]
   },
   {
    "code": "03_04",
@@ -62,7 +70,10 @@
    "name": "Animación 2D para Videojuegos",
    "cuatrimestre": 1,
    "youtube_ru": "",
-   "youtube_es": "ZawezDs6-0E",
+   "youtube_es": [
+    "ZawezDs6-0E",
+    "Oayf32SwtqU"
+   ],
    "apps": [
     "DragonBones",
     "Photoshop"
